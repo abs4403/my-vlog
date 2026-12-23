@@ -1,0 +1,9 @@
+PySide6-Essentials>=6.5
+faster-whisper>=1.0
+opencv-python-headless>=4.8
+numpy>=1.24
+Pillow>=10.1
+imageio-ffmpeg>=0.4.9
+# Optional but recommended: offline English -> Hindi translation
+argostranslate>=1.9
+cryptography>=41
